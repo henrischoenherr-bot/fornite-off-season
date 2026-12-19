@@ -1,13 +1,16 @@
 {
-  "name": "fortnite-coach-desktop",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "tauri": "tauri",
-    "icons": "tauri icon app-icon.png",
-    "build": "tauri build"
+  "name": "Fortnite Coaching App",
+  "description": "Coaching- und Performance-Tracking-App mit 1h/3h/5h Trainingsplänen",
+  "dependencies": {
+    "react-icons": "^5.0.0"
   },
-  "devDependencies": {
-    "@tauri-apps/cli": "^2"
+  "onepage": {
+    "control": {
+      "brandName": { "title": "Markenname", "type": "text", "default": "VICTORY LAB", "tab": "content", "group": "root" },
+      "topText": { "title": "Text oben", "type": "text", "default": "Viel Spaß beim Grinden!", "tab": "content", "group": "root" },
+      "playerName": { "title": "Spielername", "type": "text", "default": "Spieler", "tab": "content", "group": "root" },
+      "background": { "title": "Hintergrund", "type": "color", "default": "dark", "tab": "styles", "group": "root", "auto": false },
+      "fullHeight": { "title": "Volle Höhe", "type": "checkbox", "default": true, "tab": "layout", "group": "root" }
+    }
   }
 }
